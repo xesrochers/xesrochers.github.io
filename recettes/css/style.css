@@ -13,8 +13,8 @@ footer p a:hover {text-decoration: underline; }
 
 a { padding: 10px; border: 1px solid lightskyblue; border-radius: 5px }
 
-hr { display: none }
-hr.keep { display: block; color: lightskyblue; padding: 0; margin: 10px 0}
+gaga.hr { display: none }
+hr { display: block; color: lightskyblue; padding: 0; margin: 10px 0}
 
 h1 { font-size: 1.8em; text-transform: lowercase; margin-bottom: 10px }
 h1 a { display: block;text-decoration:none;  border: none;}
