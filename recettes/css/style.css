@@ -1,41 +1,63 @@
 /* Eric Meyer's Reset CSS v2.0 - http://cssreset.com */
 html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,embed,figure,figcaption,footer,header,hgroup,menu,nav,output,ruby,section,summary,time,mark,audio,video{border:0;font-size:100%;font:inherit;vertical-align:baseline;margin:0;padding:0}article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}body{line-height:1}ol,blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:none}table{border-collapse:collapse;border-spacing:0}
 
-body {background-color: #222; color: #aaa; font-family: Ubuntu; font-size: 20px; }
+body {
+	background-color: #222; 
+	color: #aaa; 
+	font-family: Ubuntu; 
+	font-size: 20px; 
+}
 
-div#wrapper{ padding: .5em 2em; }
+h1.brand { 
+	font-size: 2em; 
+}
 
-div#content{ margin-bottom: 2em;}
+h1 { 
+	margin: 20px 0 10px 0;
+	font-size: 1.8em; 
+	text-transform: capitalize;
+}
 
-footer{ padding: 1em 0em 5em 0em; font-style: italic; font-size: .7em }
-footer p a {font-family: Orbitron; font-style: normal; text-decoration: none; border: none; padding: 0}
-footer p a:hover {text-decoration: underline; }
+h1 a { 
+	display: block;
+	text-decoration:none;
+	border: none;
+}
+
+h2 { 
+	margin: 40px 0 10px 0;
+}
+
 
 a { padding: 10px; border: 1px solid lightskyblue; border-radius: 5px }
 
-gaga.hr { display: none }
-hr { display: block; color: lightskyblue; padding: 0; margin: 10px 0}
-
-h1 { font-size: 1.8em; text-transform: lowercase; margin-bottom: 10px }
-h1 a { display: block;text-decoration:none;  border: none;}
-h2 { margin-top: 20px; }
-
-h1.brand { font-size: 2em; margin-bottom:: 0;}
-h1.brand a { padding: 0 }
-
-main {
-	margin-top: 1em; 
+hr { 
+	display: block; 
+	color: lightskyblue; 
+	padding: 0; 
+	margin: 10px 0;
 }
 
-li { font-size: .9em; padding-left: .5em; }
 
-.html li, .rcp-collection li { list-style: none; padding-left: 10px;}
+p {
+	font-size: .8em;
+	margin: 10px 0;
+}
 
-.html li a, .rcp-collection li a { text-decoration: none; text-transform: lowercase;margin: 5px 0 ; display:block; width: 70%;}
+ul, p { 
+	margin: 20px 0 10px 0;
+}
 
+li {
+	margin-left: 30px;
+	font-size: .8em; 
+	padding-left: .5em; 
+}
 
 dl {
-	padding: 10px 0;
+	font-size: .8em;
+	padding: 5px 0;
+	border-bottom: 1px solid #555;
 }
 
 dt {
@@ -49,6 +71,47 @@ dd {
 	display:inline-block;
 }
 
+
+.html li, .rcp-collection li { 
+	list-style: none; 
+	padding-left: 10px;
+}
+
+.html li a, .rcp-collection li a { 
+	text-decoration: none; 
+	text-transform: lowercase;
+	margin: 5px 0 ;
+	display:block;
+	width: 70%;
+}
+
+
+div#wrapper{ 
+	padding: .5em 2em; 
+}
+
+div#content{ 
+	margin-bottom: 2em;
+}
+
+footer { 
+	padding: 1em 0em 5em 0em; 
+	font-style: italic; 
+	font-size: .7em;
+}
+
+footer p a {
+	font-family: Orbitron; 
+	font-style: normal; 
+	text-decoration: none; 
+	border: none; 
+	padding: 0;
+}
+
+footer p a:hover {
+	text-decoration: underline;
+}
+
 /* phone */
 @media (max-width: 500px) {
 	li { font-size: .8em;}
@@ -60,9 +123,15 @@ dd {
 
 
 @media print {
-	body { background-color: white; color: black; font-family: Corbel, "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", "Bitstream Vera Sans", "Liberation Sans", Verdana, "Verdana Ref", sans-serif;
- }
-	h1, h2, a { color: black !important }
+	body { 
+		background-color: white; 
+		color: black; 
+		font-family: Corbel, "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", "Bitstream Vera Sans", "Liberation Sans", Verdana, "Verdana Ref", sans-serif;
+ 	}
+
+	h1, h2, a { 
+		color: black !important
+	}
 
 	.container {
 		margin: 1em 1em 1em 2em;
