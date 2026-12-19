@@ -34,6 +34,21 @@ li { font-size: .9em; padding-left: .5em; }
 .html li a, .rcp-collection li a { text-decoration: none; text-transform: lowercase;margin: 5px 0 ; display:block; width: 70%;}
 
 
+dl {
+	padding: 10px 0;
+}
+
+dt {
+	width: 30%;
+	float: left;
+	display:inline-block;
+}
+
+dd {
+	width: 69%;
+	display:inline-block;
+}
+
 /* phone */
 @media (max-width: 500px) {
 	li { font-size: .8em;}
