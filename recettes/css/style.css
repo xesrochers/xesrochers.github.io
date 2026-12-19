@@ -20,6 +20,7 @@ h1 {
 
 h1 a { 
 	display: block;
+	color: #aaa;
 	text-decoration:none;
 	border: none;
 }
@@ -75,6 +76,32 @@ dd {
 }
 
 
+ul.buttons { 
+	list-style-position: outside;
+}
+
+ul.buttons li {
+	display: inline-block;
+	margin-left: 0;
+	float: left;
+}
+
+ul.buttons li a {
+	width: 125px;
+	height: 2em;
+	display: block;
+	text-decoration: none;
+	color: #999;
+	background-color: #333;
+	margin-top: 10px;
+	border: none;
+}
+
+ul.buttons li a:hover {
+	background-color: #444;
+} 
+
+/*
 .html li, .rcp-collection li { 
 	list-style: none; 
 	padding-left: 10px;
@@ -87,7 +114,7 @@ dd {
 	display:block;
 	width: 70%;
 }
-
+*/
 
 div#wrapper{ 
 	padding: .5em 2em; 
@@ -97,13 +124,16 @@ div#content{
 	margin-bottom: 2em;
 }
 
-footer { 
+.bijou { 
+	position: fixed;
+	bottom: 10px;
+	right: 10%;
 	padding: 1em 0em 5em 0em; 
 	font-style: italic; 
 	font-size: .7em;
 }
 
-footer p a {
+.bijou p a {
 	font-family: Orbitron; 
 	font-style: normal; 
 	text-decoration: none; 
@@ -111,7 +141,7 @@ footer p a {
 	padding: 0;
 }
 
-footer p a:hover {
+.bijou p a:hover {
 	text-decoration: underline;
 }
 
