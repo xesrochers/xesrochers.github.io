@@ -66,6 +66,7 @@ dl {
 }
 
 dt {
+	text-transform: lowercase;
  	grid-column: 1;
 	padding: 5px 0;
 	border-bottom: 1px solid #555;
