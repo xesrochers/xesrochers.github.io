@@ -1,6 +1,37 @@
 <!DOCTYPE html>
 <html>
 	<head>
+		<styles>
+			.loader {
+			  height: 6px;
+			  width: 180px;
+			  background: #44C69645;
+			  border-radius: 8px;
+			  position: relative;
+			  overflow-x: hidden;
+			}
+
+			.loader::after {
+			  content: "";
+			  height: 6px;
+			  width: 90px;
+			  position: absolute;
+			  top: 0;
+			  left: 0;
+			  background: #05CFFF;
+			  animation: move 1s ease infinite;
+			  border-radius: 8px;
+			}
+
+			@keyframes move {
+			  0% {
+			    left: -100%;
+			  }
+			  100% {
+			    left: 100%;
+			  }
+			}
+		</styles>
 		<script>
 			function redirect() {
 				location.replace("/recettes");
@@ -9,12 +40,13 @@
 			// Do not redirect right away - html cache thing (and refresh for changes)
 			setTimeout(() => {
   				redirect();
-			}, 5000);
+			}, 3000);
 
 		</script>
 	</head>
 	<body>
 		<h1>Redirecting...</h1>
 		<p>Redirecting to <a href='/recettes'>recettes</a>.</p>
+		<div class='loader'></div>
 	</body>
 </html>
