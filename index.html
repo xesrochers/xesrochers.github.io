@@ -5,7 +5,12 @@
 			function redirect() {
 				location.replace("/recettes");
 			}
-			//redirect();
+
+			// Do not redirect right away - html cache thing (and refresh for changes)
+			setTimeout(() => {
+  				redirect();
+			}, 5000);
+
 		</script>
 	</head>
 	<body>
