@@ -129,15 +129,27 @@ div#content{
 	margin-bottom: 2em;
 }
 
-.archives {
-	padding-top: 3em;
+div.clearfloat {
+	clear: left;
 }
 
-.archives, .bijou{ 
-	clear: left;
+.archives { 
 	margin: 10px;
+	padding-top: 10px;
 	font-size: .8em;
 }
+
+.bijou { 
+	margin: 10px;
+	padding-top: 0;
+	font-style: italic; 
+	font-size: .7em;
+}
+
+.archives p, .bijou p { 
+	text-align: right;
+	margin-right: 5%;
+} 
 
 .archives a, .bijou a { 
 	padding: 0;
@@ -147,12 +159,6 @@ div#content{
 
 .archives a:hover, .bijou a:hover {
 	text-decoration: underline;
-}
-
-.bijou { 
-	padding-top: 0;
-	font-style: italic; 
-	font-size: .7em;
 }
 
 .bijou a {
