@@ -129,25 +129,37 @@ div#content{
 	margin-bottom: 2em;
 }
 
-.bijou { 
+.archives {
+	padding-top: 3em;
+}
+
+.archives, .bijou{ 
 	clear: left;
-	margin: 10% 0 10% 10px;
-	padding: 1em 0em 5em 0em; 
+	margin: 10px;
+	font-size: .8em;
+}
+
+.archives a, .bijou a { 
+	padding: 0;
+	margin: 0;
+	text-decoration: none; 
+} 
+
+.archives a:hover, .bijou a:hover {
+	text-decoration: underline;
+}
+
+.bijou { 
+	padding-top: 0;
 	font-style: italic; 
 	font-size: .7em;
 }
 
-.bijou p a {
+.bijou a {
 	font-family: Orbitron; 
 	font-style: normal; 
-	text-decoration: none; 
-	border: none; 
-	padding: 0;
 }
 
-.bijou p a:hover {
-	text-decoration: underline;
-}
 
 /* phone */
 @media (max-width: 500px) {
