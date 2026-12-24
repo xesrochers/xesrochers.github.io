@@ -35,6 +35,12 @@ a {
 	border-radius: 5px 
 }
 
+em {
+	padding: 10px;
+	background-color: #442;
+	border-radius: 5px;
+}
+
 hr { 
 	display: block; 
 	color: lightskyblue; 
