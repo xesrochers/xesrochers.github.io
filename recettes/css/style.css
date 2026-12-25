@@ -36,9 +36,18 @@ a {
 }
 
 em {
+	display: inline-block;
 	padding: 10px;
 	background-color: #442;
 	border-radius: 5px;
+}
+
+b {
+	font-weight: bold;
+}
+
+i {
+	font-style: italic;
 }
 
 hr { 
