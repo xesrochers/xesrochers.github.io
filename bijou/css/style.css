@@ -96,6 +96,7 @@ h2 {
 h3 {
 	font-size: 1.5em; 
 	padding: .2em 0; 
+	margin-top: 1em;
 }
 
 p {
@@ -155,8 +156,9 @@ ol {
 
 pre, pre > code {
 	background-color: #333;
-	margin: 0;
-	padding: 0;
+    border: white solid 1px;
+    padding: 10px;
+    border-radius: 5px;
 }
 
 .box {
@@ -265,19 +267,28 @@ table tbody tr:nth-child(even) {
     background-color: #555;
 }
 
-code {
-	color: lightskyblue;
-	background-color: inherit;
-	border-left: 4px solid white;
-}
 
 blockquote {
 	color: lightskyblue;
+	font-style: italic;
 	padding: 10px 5px;
 	border-radius: 5px;
 	background-color: #333;
 }
 
+blockquote::before {
+  content: '"';
+}
+
+blockquote::after {
+  content: '"';
+}
+
+blockquote + * {
+	color: lightskyblue;
+	font-weight: bold;
+	font-style: italic;
+}
 
 
 /**************************
@@ -331,6 +342,31 @@ dd {
 	margin: .5em 1em;
 	font-style: italic;
 }
+
+
+.bijou-tests-recipe-html dl {
+	display: grid;
+	font-size: .8em;
+	padding: 5px 0;
+	grid-template-columns: max-content 1fr;
+}
+
+.bijou-tests-recipe-html dt {
+	text-transform: lowercase;
+ 	grid-column: 1;
+	padding: 5px 0;
+	border-bottom: 1px solid #555;
+}
+
+.bijou-tests-recipe-html dd {
+	margin: 0;
+	grid-column: 2;
+	padding: 5px 10px;
+	border-bottom: 1px solid #555;
+}
+
+
+
 
 hr {
 	margin: 10px 0;

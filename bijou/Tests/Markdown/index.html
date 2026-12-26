@@ -6,89 +6,127 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bijou - Markdown</title>
     <link rel='stylesheet' href='http://fonts.googleapis.com/css?family=Orbitron' />    
-    <link rel="stylesheet" href="\bijou/css/unittests.css" />
-    <link rel="stylesheet" href="\bijou/css/skeleton.css" />
-    <link rel="stylesheet" href="\bijou/css/lightbox.css" />
-    <link rel="stylesheet" href="\bijou/css/masonry.css" />
-    <link rel="stylesheet" href="\bijou/css/slider.css" />
-    <link rel="stylesheet" href="\bijou/css/gallery.css" />
-    <link rel="stylesheet" href="\bijou/css/link.css" />
-    <link rel="stylesheet" href="\bijou/css/topnav.css" />
-    <link rel="stylesheet" href="\bijou/css/style.css" />
+    <link rel="stylesheet" href="/bijou/css/unittests.css" />
+    <link rel="stylesheet" href="/bijou/css/skeleton.css" />
+    <link rel="stylesheet" href="/bijou/css/lightbox.css" />
+    <link rel="stylesheet" href="/bijou/css/masonry.css" />
+    <link rel="stylesheet" href="/bijou/css/slider.css" />
+    <link rel="stylesheet" href="/bijou/css/gallery.css" />
+    <link rel="stylesheet" href="/bijou/css/link.css" />
+    <link rel="stylesheet" href="/bijou/css/topnav.css" />
+    <link rel="stylesheet" href="/bijou/css/style.css" />
 
-    <script src="\bijou/js/jquery.min.js"></script>
-    <script src="\bijou/js/lightbox.min.js"></script>
-    <script src="\bijou/js/masonry.min.js"></script>
-    <script src="\bijou/js/class.Slider.js"></script>
-    <script src="\bijou/js/class.SearchBox.js"></script>
-    <script src="\bijou/js/class.TopNav.js"></script>
-    <script src="\bijou/js/class.Filter.js"></script>
-    <script src="\bijou/js/class.Lightbox.js"></script>
-    <script src="\bijou/js/class.Masonry.js"></script>
-    <script src="\bijou/js/class.UnitTests.js"></script>
+    <script src="/bijou/js/jquery.min.js"></script>
+    <script src="/bijou/js/lightbox.min.js"></script>
+    <script src="/bijou/js/masonry.min.js"></script>
+    <script src="/bijou/js/class.Slider.js"></script>
+    <script src="/bijou/js/class.SearchBox.js"></script>
+    <script src="/bijou/js/class.TopNav.js"></script>
+    <script src="/bijou/js/class.Filter.js"></script>
+    <script src="/bijou/js/class.Lightbox.js"></script>
+    <script src="/bijou/js/class.Masonry.js"></script>
+    <script src="/bijou/js/class.UnitTests.js"></script>
   </head>
   <body class="md bijou-tests-markdown-html ">
     <div id="wrapper">
       <header>
-        <h1><a href='\bijou/'>Bijou</a><span class='notice'> - local</span></h1>
+        <h1><a href='/bijou/'>Bijou</a><span class='notice'> - local</span></h1>
         <div id='topnav' class='inline'>
           <a class='hamburger' href='#'>=</a>
-<a href='\bijou/Basics/'>Basics</a>
-<a href='\bijou/Options/'>Options</a>
-<a href='\bijou/Tags/'>Tags</a>
-<a href='\bijou/Tests/'>Tests</a>
-<a href='\bijou/Search/'>Search</a>
+<a href='/bijou/Basics/'>Basics</a>
+<a href='/bijou/Options/'>Options</a>
+<a href='/bijou/Tags/'>Tags</a>
+<a href='/bijou/Tests/'>Tests</a>
+<a href='/bijou/Search/'>Search</a>
 
         </div>
       </header>
 
       <main>
           
-<h1> Markdown Tests</h1><hr/>
+<h1> Markdown Tests</h1>
+
+<hr/>
+
 <h2> Lorem</h2>
-<p>Lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum BINGlorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum BANGlorem ipsum lorem ipsum lorem ipsum lorem ipsum BOOM-BOOM-BOOM
+
+<p>
+Lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum BING
+lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum BANG
+lorem ipsum lorem ipsum lorem ipsum lorem ipsum BOOM-BOOM-BOOM
 </p>
+
 <h2> CSS</h2>
-<div><div class='red'> This line has a CSS of red</div><div class='blu'> This line has a CSS of blue </div>
-</div>
-<h3> Objectives</h3>
-<ul><li> Clearer/cleaner code</li><li> Modern implementation technologies</li>
+
+<div class='red'> This line has a CSS of red</div>
+<div class='blu'> This line has a CSS of blue </div>
+
+
+<h3> Unordered List</h3>
+
+<ul>
+<li> Clearer/cleaner code</li>
+<li> Modern implementation technologies</li>
 </ul>
-<h3> Technologies:</h3>
-<ol><li>1- MVC (TextTemplating/CodeGeneration)</li><li>2- Responsive Design</li><li>4- Selenuim Testing Platform</li>
+
+<h3> Ordered List (colon type)</h3>
+<ol>
+<li> Giovani</li>
+<li> Gorgio</li>
 </ol>
-<h3> Buzzards</h3>
-<ol><li> Giovani</li><li> Gorgio</li><li> Jackoo!</li>
+<ol>
+<li> Jackoo!</li>
+<li> Complicated line with a colon. Is it working?</li>
 </ol>
+
+<h3> Ordered List (hyphen type)</h3>
+<ol>
+<li> Giovani</li>
+<li> Gorgio</li>
+<li> Jackoo!</li>
+<li> Complicated line with a hyphenated word like half-moon. Is this working?</li>
+</ol>
+
 <h3> Quotes</h3>
-<blockquote> The era of procrastination, of half-measures, of soothing and baffling expedients, of delays is coming to its close. In its place we are entering a period of consequences.
-</blockquote>
-<p>Winston Churchill
+<blockquote>
+ The era of procrastination, of half-measures, of soothing and baffling expedients, of delays is coming to its close. In its place we are entering a period of consequences.
+</blockquote><p>
+Winston Churchill
 </p>
+
 <h3> Code snipet</h3>
-<pre><code>
+<code><pre>
 function helloworld() {
    alert('Hello World!');
 }
-</code></pre>
+</pre></code>
+
 <h3> Table tests</h3>
+
 <table>
+
 	<tr>
 	<th>First</th>
 	<th>Last</th>
 	<th>Age</th>
 	<th>Sex</th></tr>
+
+	<tr></tr>
+
 	<tr>
 	<td>John</td>
 	<td>Smith</td>
 	<td>23</td>
 	<td>Male</td></tr>
+
 	<tr>
 	<td>Jane</td>
 	<td>Smith</td>
 	<td>20</td>
 	<td>Female</td></tr>
 </table>
+
+
       </main>
 
       <footer>
